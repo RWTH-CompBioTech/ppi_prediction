@@ -1,0 +1,34 @@
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.sh
+
+# wandb / Experiment-Daten
+ae/wandb/
+ae/__pycache__/
+*/wandb/
+test/
+sweep_evaluation/
+publication_tools/
+interaction_clustering/
+
+# Andere oft ignorierte Dateien
+*.log
+.DS_Store
+.env
+sweep_evaluation/
+publication_tools/
+/interaction/wandb/
+/interaction_clustering/
+/publication_tools/
+/simulation/
+/test/
+
+infinite_launcher.py
+maintasks.py
+tf_test.py

@@ -1,0 +1,9 @@
+cuda-python==11.8.0
+keras==2.11.0
+libclang==18.1.1
+numpy==1.26.4
+tensorboard==2.11.2
+tensorflow==2.11.0
+tensorrt==10.5.0
+biopython==1.84
+tqdm==2.2.3
